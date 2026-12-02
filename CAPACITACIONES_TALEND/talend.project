@@ -4,4 +4,5 @@
     <migrationTask xmi:id="_up6voOzfEfG0crc1gqfz_A" id="org.talend.repository.model.migration.CheckProductVersionMigrationTask" breaks="7.1.0" version="7.1.1"/>
   </TalendProperties:Project>
   <TalendProperties:User xmi:id="_upKhsuzfEfG0crc1gqfz_A" login="avazquezv@eglobal.us.qlikcloud.com" firstName="Anabell" lastName="Vazquez" type="DQ"/>
+  <TalendProperties:User xmi:id="_217beu5lEfG-isgwnLghOg" login="jfloress@eglobal.us.qlikcloud.com" firstName="Jonathan" lastName="Flores Soto" type="DQ"/>
 </xmi:XMI>
