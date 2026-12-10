@@ -24,7 +24,26 @@
     "version" : "Latest",
     "type" : "property"
   }, {
+    "id" : "_i68egO85EfGZLYmT9J6BxQ",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
     "id" : "_GC09UO8xEfGZLYmT9J6BxQ - CLIENTE",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_K0mQsPS3EfG0dt2-phvehA",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_I0UeMPS7EfG0dt2-phvehA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_I0UeMPS7EfG0dt2-phvehA - FACTURA",
     "version" : "Latest",
     "type" : "schema"
   } ]
