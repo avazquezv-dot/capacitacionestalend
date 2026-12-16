@@ -4,7 +4,7 @@
   <orgomg.cwm.resource.record:RecordFile xmi:id="_I0UeMvS7EfG0dt2-phvehA" name="default" dataManager="_I0UeMfS7EfG0dt2-phvehA">
     <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_I0UeM_S7EfG0dt2-phvehA" id="_1fSjMPS6EfG0dt2-phvehA" label="FACTURA">
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_I0UeNPS7EfG0dt2-phvehA" label="NUM_FACTURA" length="13" talendType="id_Long" pattern="&quot;dd-MM-yyyy&quot;"/>
-      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_I0UeNfS7EfG0dt2-phvehA" label="CEDULA" length="10" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_I0UeNfS7EfG0dt2-phvehA" label="CEDULA" length="-1" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_I0UeNvS7EfG0dt2-phvehA" label="FECHA_EMISION" length="10" talendType="id_Date" pattern="&quot;dd-MM-yyyy&quot;"/>
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_I0UeN_S7EfG0dt2-phvehA" label="AUTORIZACION" length="1" talendType="id_Integer" pattern="&quot;dd-MM-yyyy&quot;"/>
       <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_I0UeOPS7EfG0dt2-phvehA" label="MONTO" length="6" precision="4" talendType="id_Float" pattern="&quot;dd-MM-yyyy&quot;"/>

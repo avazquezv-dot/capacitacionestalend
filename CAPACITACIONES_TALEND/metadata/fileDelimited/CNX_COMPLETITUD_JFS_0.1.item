@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore">
+  <TalendMetadata:DelimitedFileConnection xmi:id="_4ovrcPlwEfG8FaEkv939AA" name="CNX_COMPLETITUD_JFS" dataPackage="_4ovrcflwEfG8FaEkv939AA" Server="Localhost 127.0.0.1" FilePath="C:/Talend/Capacitaciones Talend/Dev/BaseDeDatosERP/DATOS COMPLETITUD/01_clientes_completitud.csv" Encoding="windows-1252" FieldSeparatorValue="&quot;,&quot;" RowSeparatorValue="&quot;\n&quot;" UseHeader="true" HeaderValue="1" FirstLineCaption="true" FieldSeparatorType="Custom ANSI"/>
+  <orgomg.cwm.resource.record:RecordFile xmi:id="_4ovrcflwEfG8FaEkv939AA" name="default" dataManager="_4ovrcPlwEfG8FaEkv939AA">
+    <ownedElement xsi:type="TalendMetadata:MetadataTable" xmi:id="_4ovrcvlwEfG8FaEkv939AA" id="_kwgVsPlwEfG8FaEkv939AA" label="Completitud">
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_4ovrc_lwEfG8FaEkv939AA" label="ID_CLIENTE" length="4" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_4ovrdPlwEfG8FaEkv939AA" label="NOMBRE" length="9" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_4ovrdflwEfG8FaEkv939AA" label="APELLIDO" length="9" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_4ovrdvlwEfG8FaEkv939AA" label="CORREO" length="21" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_4ovrd_lwEfG8FaEkv939AA" label="TELEFONO" length="10" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+      <feature xsi:type="TalendMetadata:MetadataColumn" xmi:id="_4ovrePlwEfG8FaEkv939AA" label="CIUDAD" length="9" talendType="id_String" pattern="&quot;dd-MM-yyyy&quot;"/>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+</xmi:XMI>
