@@ -3,6 +3,6 @@
   "disable" : null,
   "requiredInstallableUnits" : [ {
     "id" : "org.talend.studio.components.tcompv0.googledrive.feature.feature.group",
-    "name" : "Google Drive"
+    "name" : null
   } ]
 }

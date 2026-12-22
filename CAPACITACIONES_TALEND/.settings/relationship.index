@@ -1,1 +1,111 @@
-[ ]
+[ {
+  "baseItem" : {
+    "id" : "_8nQ60P4jEfGIU8h-MTV_-A",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_8MDwEP4kEfGIU8h-MTV_-A",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_8MDwEP4kEfGIU8h-MTV_-A - CLIENTES_FORMATO",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_AVMS4O5yEfG-isgwnLghOg",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_GC09UO8xEfGZLYmT9J6BxQ",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_GC09UO8xEfGZLYmT9J6BxQ - CLIENTE",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_AXYEMO5yEfG1epGXo0xvpw",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_GC09UO8xEfGZLYmT9J6BxQ",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_i68egO85EfGZLYmT9J6BxQ",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_GC09UO8xEfGZLYmT9J6BxQ - CLIENTE",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_K0mQsPS3EfG0dt2-phvehA",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_I0UeMPS7EfG0dt2-phvehA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_zytkAPfYEfGDquUHnLLlJw",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_I0UeMPS7EfG0dt2-phvehA - FACTURA",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_zytkAPfYEfGDquUHnLLlJw - LOCAL",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_LxIHAPlwEfG8FaEkv939AA",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_4ot2QPlwEfG8FaEkv939AA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_4ot2QPlwEfG8FaEkv939AA - Completitud",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+}, {
+  "baseItem" : {
+    "id" : "_zcgboPlmEfG8FaEkv939AA",
+    "version" : "0.1",
+    "type" : "job"
+  },
+  "relatedItems" : [ {
+    "id" : "_GC09UO8xEfGZLYmT9J6BxQ",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_I0UeMPS7EfG0dt2-phvehA",
+    "version" : "Latest",
+    "type" : "property"
+  }, {
+    "id" : "_GC09UO8xEfGZLYmT9J6BxQ - CLIENTE",
+    "version" : "Latest",
+    "type" : "schema"
+  }, {
+    "id" : "_I0UeMPS7EfG0dt2-phvehA - FACTURA",
+    "version" : "Latest",
+    "type" : "schema"
+  } ]
+} ]
